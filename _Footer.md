@@ -1,0 +1,1 @@
+**Minder IPC** — Independent C++17 IPC Driver for Linux & BSD (`GPL-2.0-only OR BSD-3-Clause` core / `BSD-3-Clause` BSD PALs / `GPL-2.0-only` Linux PAL) · [Source Repository](https://github.com/jimedranddotorg/minder) · [Report an Issue](https://github.com/jimedranddotorg/minder/issues)
